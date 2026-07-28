@@ -1,0 +1,6 @@
+{
+  "name": "Hermes Workspace",
+  "description": "Minimalist multi-workspace productivity suite with Idea post-it canvas, Kanban, Gantt chart, Desk planner, and Volume log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
